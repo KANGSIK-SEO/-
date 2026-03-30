@@ -298,8 +298,11 @@ class QuizGame:
             print("\n🏆 아직 퀴즈를 풀지 않았습니다.")
         else:
             total = len(self.quizzes)
-            percentage = (self.best_score // total * 100) if total > 0 else 0
-            print(f"\n🏆 최고 점수: {self.best_score}점 ({total}문제 중 {self.best_score}문제 정답)\n")
+            percentage = int((self.best_score / total * 100)) if total > 0 else 0
+            print(f"\n{'='*60}")
+            print(f"🏆 최고 점수: {self.best_score}점 ({total}문제 중 {self.best_score}문제 정답)")
+            print(f"   정답률: {percentage}%")
+            print(f"{'='*60}\n")
     
     def run(self) -> None:
         """게임 실행"""
