@@ -218,7 +218,7 @@ class QuizGame:
         
         # 결과 계산
         total_questions = len(self.quizzes)
-        score = (correct_count // total_questions) * 100 if total_questions > 0 else 0
+        score = int((correct_count / total_questions) * 100) if total_questions > 0 else 0
         
         print("\n" + "="*60)
         print(f"🏆 결과: {total_questions}문제 중 {correct_count}문제 정답! ({score}점)")
