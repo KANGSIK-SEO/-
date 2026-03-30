@@ -79,12 +79,17 @@ class QuizGame:
                 self.best_score = data.get("best_score", 0)
                 
                 if self.quizzes:
-                    print(f"\n📂 저장된 데이터를 불러왔습니다. (퀴즈 {len(self.quizzes)}개, 최고점수 {self.best_score}점)")
+                    print(f"\n✅ 저장된 데이터를 불러왔습니다.")
+                    print(f"   📌 퀴즈: {len(self.quizzes)}개, 최고점수: {self.best_score}점")
                 else:
                     self._load_default_data()
             
-            except (json.JSONDecodeError, KeyError) as e:
-                print(f"\n⚠️  데이터 파일이 손상됨. 기본 데이터로 복구합니다.")
+            except json.JSONDecodeError as e:
+                print(f"\n⚠️  JSON 파일 해석 오류. 기본 데이터로 복구합니다.")
+                print(f"   오류: {str(e)[:50]}...")
+                self._load_default_data()
+            except (KeyError, ValueError) as e:
+                print(f"\n⚠️  데이터 구조 오류. 기본 데이터로 복구합니다.")
                 self._load_default_data()
         else:
             self._load_default_data()
