@@ -144,11 +144,11 @@ class QuizGame:
         print("\n" + "="*60)
         print("        🎯 나만의 퀴즈 게임 🎯")
         print("="*60)
-        print("1. 퀴즈 풀기")
-        print("2. 퀴즈 추가")
-        print("3. 퀴즈 목록")
-        print("4. 점수 확인")
-        print("5. 종료")
+        print("  1️⃣  퀴즈 풀기")
+        print("  2️⃣  퀴즈 추가")
+        print("  3️⃣  퀴즈 목록")
+        print("  4️⃣  점수 확인")
+        print("  5️⃣  종료")
         print("="*60)
     
     def get_valid_menu_choice(self) -> Optional[int]:
