@@ -183,8 +183,10 @@ class QuizGame:
         
         print(f"\n📝 퀴즈를 시작합니다! (총 {len(self.quizzes)}문제)")
         
+        # 정답 개수 추적
         correct_count = 0
         
+        # 각 퀴즈를 순회하며 출제
         for idx, quiz in enumerate(self.quizzes, 1):
             quiz.display(idx)
             
