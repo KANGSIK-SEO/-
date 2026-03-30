@@ -158,7 +158,7 @@ class QuizGame:
                 choice = input("선택: ").strip()
                 
                 if not choice:
-                    print("⚠️  1-5 사이의 숫자를 입력하세요.")
+                    print("⚠️  입력이 비어있습니다. 1-5 사이의 숫자를 입력하세요.")
                     continue
                 
                 choice_num = int(choice)
@@ -166,10 +166,10 @@ class QuizGame:
                 if 1 <= choice_num <= 5:
                     return choice_num
                 else:
-                    print("⚠️  1-5 사이의 숫자를 입력하세요.")
+                    print("⚠️  범위 오류: 1-5 사이의 숫자를 입력하세요.")
             
             except ValueError:
-                print("⚠️  숫자를 입력하세요.")
+                print("⚠️  입력 오류: 숫자를 입력하세요.")
             except (KeyboardInterrupt, EOFError):
                 print("\n\n프로그램을 종료합니다.")
                 self.save_data()
@@ -193,7 +193,7 @@ class QuizGame:
                     answer = input("정답 입력: ").strip()
                     
                     if not answer:
-                        print("⚠️  1-4 사이의 숫자를 입력하세요.")
+                        print("⚠️  입력이 비어있습니다. 1-4 사이의 숫자를 입력하세요.")
                         continue
                     
                     answer_num = int(answer)
@@ -201,10 +201,10 @@ class QuizGame:
                     if 1 <= answer_num <= 4:
                         break
                     else:
-                        print("⚠️  1-4 사이의 숫자를 입력하세요.")
+                        print("⚠️  범위 오류: 1-4 사이의 숫자를 입력하세요.")
                 
                 except ValueError:
-                    print("⚠️  숫자를 입력하세요.")
+                    print("⚠️  입력 오류: 숫자를 입력하세요.")
                 except (KeyboardInterrupt, EOFError):
                     print("\n\n퀴즈를 중단합니다.")
                     self.save_data()
@@ -254,7 +254,7 @@ class QuizGame:
                     answer_str = input("정답 번호 (1-4): ").strip()
                     
                     if not answer_str:
-                        print("⚠️  1-4 사이의 숫자를 입력하세요.")
+                        print("⚠️  입력이 비어있습니다. 1-4 사이의 숫자를 입력하세요.")
                         continue
                     
                     answer = int(answer_str)
@@ -262,10 +262,10 @@ class QuizGame:
                     if 1 <= answer <= 4:
                         break
                     else:
-                        print("⚠️  1-4 사이의 숫자를 입력하세요.")
+                        print("⚠️  범위 오류: 1-4 사이의 숫자를 입력하세요.")
                 
                 except ValueError:
-                    print("⚠️  숫자를 입력하세요.")
+                    print("⚠️  입력 오류: 숫자를 입력하세요.")
             
             new_quiz = Quiz(question, choices, answer)
             self.quizzes.append(new_quiz)
