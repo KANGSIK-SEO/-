@@ -1,5 +1,5 @@
 // 페이지 로드 시 실행 시간 표시
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     const now = new Date();
     const timeString = now.toLocaleString('ko-KR', {
         year: 'numeric',
@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', function() {
         hour12: false
     });
 
-    const containers = `
+    const infoHtml = `
         <p><strong>현재 시간:</strong> ${timeString}</p>
         <p><strong>호스트명:</strong> Docker Container</p>
         <p><strong>상태:</strong> ✅ 정상 실행 중</p>
@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     const infoElement = document.getElementById('info');
     if (infoElement) {
-        infoElement.innerHTML = containers;
+        infoElement.innerHTML = infoHtml;
     }
 
     console.log('✅ Workstation Setup Page Loaded');

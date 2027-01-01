@@ -52,7 +52,9 @@ p {
     padding: 20px;
     margin-bottom: 20px;
     border-radius: 8px;
-    transition: transform 0.3s, box-shadow 0.3s;
+    transition:
+        transform 0.3s,
+        box-shadow 0.3s;
 }
 
 .info-box:hover {
